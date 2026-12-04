@@ -12,8 +12,9 @@ I’m <strong>Khoa Nguyen (yunkhngn)</strong>, and this is my personal space to 
 </div>
 
 <div align="center">
+<p align="center">Portfolio & Notes: <a href="https://yunkhngn.dev"><strong>yunkhngn.dev</strong></a> · Khoa Nguyen (yunkhngn)</p>
 <a href="https://yunkhngn.dev" target="_blank">
-     <img src="https://img.shields.io/badge/Website-ffffff?style=for-the-badge&logo=google-chrome&logoColor=1f1f1f" target="_blank" />
+     <img alt="Khoa Nguyen (yunkhngn) — Portfolio"  src="https://img.shields.io/badge/Website-ffffff?style=for-the-badge&logo=google-chrome&logoColor=1f1f1f" target="_blank" />
   </a>
   <a href="https://www.facebook.com/yunkhngn/">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
